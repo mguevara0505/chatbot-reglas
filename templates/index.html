@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Chatbot Flask</title>
+    <link
+      rel="stylesheet"
+      href="{{ url_for('static', filename='css/style.css') }}"
+    />
+  </head>
+  <body>
+    <div id="chatbox">
+      <div
+        style="
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+        "
+      >
+        <h2 style="margin: 0">Chatbot Flask</h2>
+        <button
+          id="mic-btn"
+          title="Hablar"
+          style="background: none; border: none; cursor: pointer; padding: 0"
+        >
+          <img
+            src="https://www.iconpacks.net/icons/1/free-microphone-icon-342-thumb.png"
+            alt="Micrófono"
+            style="width: 28px; height: 28px"
+          />
+        </button>
+      </div>
+      <div id="messages"></div>
+      <input id="input" type="text" placeholder="Escribe algo..." />
+      <button onclick="enviar()">Enviar</button>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+  </body>
+</html>
